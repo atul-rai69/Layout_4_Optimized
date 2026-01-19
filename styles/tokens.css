@@ -1,0 +1,92 @@
+:root{
+  --font-family-base: Nunito, sans-serif;
+
+  --font-size-base: 16px;
+  --line-height-base: 1.6;
+
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  --font-size-h1: clamp(2.5rem, 4vw, 3.5rem);
+  --font-size-h2: clamp(2rem, 3vw, 2.75rem);
+  --font-size-h3: 1.5rem;
+  --font-size-h4: 1.25rem;
+
+
+  --color-text-primary: #1f2937;
+  --color-text-muted: #6b7280;
+
+  --color-primary: #0d6efd;
+  --color-primary-hover: #0b5ed7;
+
+  --color-bg-body: #ffffff;
+  --color-bg-muted: #f8f9fa;
+  --color-accent-color: #ea7c00;
+  --color-contrast-color: #ffffff;
+  --color-contrast-inverse: #282828;
+  --color-overlay-color: #060606;
+  --color-heading-color: black;
+  --color-default-color: #444444;
+
+  --surface-card: #ffffff;
+
+  --bg-section-soft: color-mix(in srgb, #f5f2ef, #f5f8fd 20%);
+
+
+  /* --color-bg-light:#ffffff;
+  --color-bg-dark: #060606;
+  --color-bg-secondary: #f5f2ef; */
+
+  --bg-primary:#ffffff;
+  --bg-inverse: #060606;
+  --bg-accent-soft: #f5f2ef;
+
+  --space-1: 0.25rem;  /* 4px */
+  --space-2: 0.5rem;   /* 8px */
+  --space-3: 1rem;     /* 16px */
+  --space-4: 1.5rem;   /* 24px */
+  --space-5: 2rem;     /* 32px */
+  --space-6: 3rem;     /* 48px */
+  --space-7: 4rem;     /* 64px */
+
+  
+
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+
+ 
+
+  --shadow-sm: 0 4px 12px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.12);
+}
+
+
+[data-theme="dark"] {
+  --color-text-primary: #f8fafc;   /* light headings / body */
+  --color-text-muted: #94a3b8;     /* muted text on dark bg */
+  --color-heading-color: #f8fafc;  /* high contrast headings */
+  --color-default-color: #cbd5e1;  /* default body text */
+
+  --color-accent-color: #14b8a6;   /* main action color */
+  --color-primary: #14b8a6;        /* map primary to accent for buttons, links */
+  --color-primary-hover: #0f766e;  /* darker teal on hover */
+  --color-contrast-color: #0f172a; /* text on accent / bright surfaces (reversed) */
+  --color-contrast-inverse: #ffffff;
+
+  --color-bg-body: #0f172a;         /* main page background */
+  --color-bg-muted: #111827;        /* muted page sections */
+  --surface-card: #1e293b;          /* card / content containers */
+
+  --bg-section-soft: color-mix( in srgb,#ffffff,#14b8a6 6%);
+
+  --bg-primary: #060606;
+  --bg-inverse: #ffffff;
+  --bg-accent-soft: #0f1f1d; 
+
+  --color-overlay-color: #020617;   /* hero overlay / modals */
+
+  
+}
